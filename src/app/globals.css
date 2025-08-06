@@ -1,0 +1,36 @@
+.container{
+  flex-direction: column;
+  
+}
+
+.header{
+  width: 100%;
+  height: 20vh;
+  background-color: #7ee232;
+}
+
+.middle-container{
+  display: flex;
+  flex-direction: row;
+}
+
+.div-left{
+  width: 60%;
+  height: 60vh;
+  background-color: #ffffff;
+  /* padding: 20px; */
+}
+
+.div-middle{
+  width: 20%;
+  height: 60vh;
+  background-color: #f2fada;
+  /* padding: 20px; */
+}
+
+.div-right{
+  width: 20%;
+  height: 60vh;
+  background-color: #d0edd3;
+  /* padding: 20px; */
+}
